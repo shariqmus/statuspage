@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T06:12:49.397Z",
+  "updatedAt": "2026-12-28T16:57:59.442Z",
   "services": [
     {
       "name": "Museum Website",
       "status": "operational",
       "httpStatus": 200,
-      "latencyMs": 681,
-      "lastChecked": "2026-12-28T06:12:49.397Z"
+      "latencyMs": 920,
+      "lastChecked": "2026-12-28T16:57:59.441Z"
     }
   ]
 }
